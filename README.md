@@ -1,6 +1,6 @@
 Sebuah script untuk setup Hyprland di Arch Linux.
 
-Preview tema:
+## Preview tema
 
 Catppuccin
 
@@ -22,7 +22,7 @@ Night Owl
 
 ![Night Owl](https://github.com/pikriawan/arch-linux-hyprland-setup-script/raw/refs/heads/main/images/Screenshot%20From%202026-09-21%2022-54-17.png)
 
-Instalasi
+## Instalasi
 
 Jalankan command berikut di Arch Linux base install:
 ```bash
